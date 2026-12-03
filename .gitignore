@@ -1,0 +1,4 @@
+/target
+# AoC asks that puzzle inputs and your session cookie stay private.
+/inputs/*.txt
+.session

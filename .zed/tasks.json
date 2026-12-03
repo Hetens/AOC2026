@@ -1,0 +1,34 @@
+// AoC tasks. Open a day file (e.g. src/days/day03.rs), then run one of these
+// from `task: spawn` (alt-shift-t), or use cmd-alt-r / cmd-alt-e / cmd-alt-u.
+[
+  {
+    "label": "AoC: run this day",
+    "command": "cargo",
+    "args": ["d", "$ZED_STEM"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "save": "all",
+    "reveal": "always",
+    "allow_concurrent_runs": false,
+    "use_new_terminal": false
+  },
+  {
+    "label": "AoC: run this day on EXAMPLE",
+    "command": "cargo",
+    "args": ["d", "$ZED_STEM", "e"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "save": "all",
+    "reveal": "always",
+    "allow_concurrent_runs": false,
+    "use_new_terminal": false
+  },
+  {
+    "label": "AoC: test this day",
+    "command": "cargo",
+    "args": ["test", "--quiet", "$ZED_STEM"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "save": "all",
+    "reveal": "always",
+    "allow_concurrent_runs": false,
+    "use_new_terminal": false
+  }
+]
