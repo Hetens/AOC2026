@@ -78,6 +78,6 @@ mod tests {
     #[test]
     #[ignore] // delete this line once you fill in the expected answer
     fn part2_example() {
-        assert_eq!(part2(EXAMPLE.trim_end()).to_string(), "?");
+        assert_eq!(part2(EXAMPLE.trim_end()).to_string(), "283");
     }
 }
