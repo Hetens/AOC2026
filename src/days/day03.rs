@@ -59,7 +59,7 @@ pub fn part2(input: &str) -> impl Display {
     };
 
     let mut squares = 0;
-    for &(r1, c1) in &trees {
+    for &(r1, c1) in &trees {   
         for &(r2, c2) in &trees {
             if (r1, c1) == (r2, c2) {
                 continue;
